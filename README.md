@@ -5,11 +5,11 @@ Testes e exemplos com **Raspberry Pi Pico** em **CircuitPython**: sensores ambie
 Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou importe a partir dele) e veja a saída no console serial.
 
 <p align="center">
-  <img src="Pico/Img/Raspberry_Pi_Pico.webp" alt="Raspberry Pi Pico" width="160">
-  <img src="Pico/Img/BMP_280.webp" alt="Sensor BMP280" width="160">
-  <img src="Pico/Img/DHT_22.webp" alt="Sensor DHT22" width="160">
-  <img src="Pico/Img/Micro_SD_Card_Module.webp" alt="Módulo de cartão micro SD" width="160">
-  <img src="Pico/Img/Display_OLED_128x64.webp" alt="Display OLED SSD1306 128×64" width="160">
+  <img src="Pico/img/Raspberry_Pi_Pico.webp" alt="Raspberry Pi Pico" width="160">
+  <img src="Pico/img/BMP_280.webp" alt="Sensor BMP280" width="160">
+  <img src="Pico/img/DHT_22.webp" alt="Sensor DHT22" width="160">
+  <img src="Pico/img/Micro_SD_Card_Module.webp" alt="Módulo de cartão micro SD" width="160">
+  <img src="Pico/img/Display_OLED_128x64.webp" alt="Display OLED SSD1306 128×64" width="160">
 </p>
 
 ## O que tem aqui
