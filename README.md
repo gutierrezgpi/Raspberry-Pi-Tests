@@ -9,6 +9,7 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
   <img src="Pico/Img/BMP_280.webp" alt="Sensor BMP280" width="160">
   <img src="Pico/Img/DHT_22.webp" alt="Sensor DHT22" width="160">
   <img src="Pico/Img/Micro_SD_Card_Module.webp" alt="Módulo de cartão micro SD" width="160">
+  <img src="Pico/Img/Display_OLED_128x64.webp" alt="Display OLED SSD1306 128×64" width="160">
 </p>
 
 ## O que tem aqui
