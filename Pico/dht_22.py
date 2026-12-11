@@ -5,7 +5,7 @@ Pinout
 |-----|--------|
 |VCC  |3V3(OUT)|
 |GND  |GND     |
-|SDA  |GP13    |
+|Dados|GP16    |
 
 GitHub Modules
 https://github.com/adafruit/Adafruit_CircuitPython_DHT/releases/tag/4.0.4
@@ -18,7 +18,7 @@ import board
 import adafruit_dht
 
 # Setup
-dht22 = adafruit_dht.DHT22(board.GP9)
+dht22 = adafruit_dht.DHT22(board.GP16)
 
 # Routine
 sleep(2)
