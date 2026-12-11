@@ -45,7 +45,9 @@ Bibliotecas da Adafruit (copie para `CIRCUITPY/lib`):
 
 ## Ligações
 
-Os diagramas estão em `Pico/Pinout/`. A montagem abaixo é a mesma do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então os testes rodam sem mudar fios.
+Os diagramas ficam em `Pico/pinout/`. A montagem abaixo é a mesma do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então os testes rodam sem mudar fios.
+
+<img src="Pico/pinout/Pico.png" alt="Pinagem do Raspberry Pi Pico" width="600">
 
 ### BMP280
 
@@ -56,6 +58,8 @@ Os diagramas estão em `Pico/Pinout/`. A montagem abaixo é a mesma do [Datalogg
 | SDA | GP14 |
 | SCL | GP15 |
 
+<img src="Pico/pinout/Pico%20X%20BMP280.png" alt="Ligação do BMP280 ao Pico" width="600">
+
 ### DHT22
 
 | DHT22 | Pico |
@@ -63,6 +67,8 @@ Os diagramas estão em `Pico/Pinout/`. A montagem abaixo é a mesma do [Datalogg
 | VCC | 3V3(OUT) |
 | GND | GND |
 | Dados | GP16 |
+
+<img src="Pico/pinout/Pico%20X%20DHT22.png" alt="Ligação do DHT22 ao Pico" width="600">
 
 ### OLED SSD1306 (128×64)
 
@@ -89,6 +95,14 @@ Fica no I2C0, separado do BMP280 (I2C1).
 | MOSI | GP11 |
 | SCK | GP10 |
 | CS | GP13 |
+
+<img src="Pico/pinout/Pico%20X%20SD%20Card.png" alt="Ligação do módulo de cartão SD ao Pico" width="600">
+
+### Alimentação externa
+
+Fonte de 5 V na VSYS através de um diodo Schottky (1N5819, datasheet em `Datasheet/`), que impede a fonte de alimentar a USB do computador quando as duas estão ligadas. O `Pico/medir_vsys.py` acompanha essa tensão.
+
+<img src="Pico/pinout/Pico%20X%20Battery.png" alt="Fonte de 5 V ligada à VSYS do Pico por um diodo" width="600">
 
 ### Estabilidade da alimentação
 
