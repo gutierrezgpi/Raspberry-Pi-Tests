@@ -5,11 +5,12 @@ Testes e exemplos com **Raspberry Pi Pico** em **CircuitPython**: sensores ambie
 Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou importe a partir dele) e veja a saída no console serial.
 
 <p align="center">
-  <img src="Pico/img/Raspberry_Pi_Pico.webp" alt="Raspberry Pi Pico" width="160">
-  <img src="Pico/img/BMP_280.webp" alt="Sensor BMP280" width="160">
-  <img src="Pico/img/DHT_22.webp" alt="Sensor DHT22" width="160">
-  <img src="Pico/img/Micro_SD_Card_Module.webp" alt="Módulo de cartão micro SD" width="160">
-  <img src="Pico/img/Display_OLED_128x64.webp" alt="Display OLED SSD1306 128×64" width="160">
+  <img src="Imagens/Pico.webp" alt="Raspberry Pi Pico" width="160">
+  <img src="Imagens/BMP280.webp" alt="Sensor BMP280" width="160">
+  <img src="Imagens/DHT22.webp" alt="Sensor DHT22" width="160">
+  <img src="Imagens/LDR.webp" alt="Sensor de luz LDR" width="160">
+  <img src="Imagens/Modulo_Cartao_Micro_SD.webp" alt="Módulo de cartão micro SD" width="160">
+  <img src="Imagens/OLED_SSD1306.webp" alt="Display OLED SSD1306 128×64" width="160">
 </p>
 
 ## O que tem aqui
@@ -28,6 +29,9 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
 | `Pico/media_control.py` | Botões físicos de mídia (play/pause, faixa, volume) |
 | `Serial/` | Troca de dados entre o Pico e o computador pela USB (`usb_cdc`), com leitores para Linux e Windows |
 | `Datasheet/` | Datasheets dos componentes usados |
+| `Imagens/` | Fotos dos componentes |
+| `Pinagens/` | Pinagem de cada componente (SVG) |
+| `Pico/conexao/` | Diagramas de ligação de cada componente ao Pico (SVG) |
 
 ## Ambiente
 
@@ -45,9 +49,9 @@ Bibliotecas da Adafruit (copie para `CIRCUITPY/lib`):
 
 ## Ligações
 
-Os diagramas ficam em `Pico/pinout/`. A montagem abaixo é a mesma do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então os testes rodam sem mudar fios.
+A pinagem de cada componente fica em `Pinagens/` e os diagramas de ligação ao Pico em `Pico/conexao/`. A montagem abaixo é a mesma do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então os testes rodam sem mudar fios.
 
-<img src="Pico/pinout/Pico.png" alt="Pinagem do Raspberry Pi Pico" width="600">
+<img src="Pinagens/Pico.svg" alt="Pinagem do Raspberry Pi Pico" width="600">
 
 ### BMP280
 
@@ -58,7 +62,7 @@ Os diagramas ficam em `Pico/pinout/`. A montagem abaixo é a mesma do [Datalogge
 | SDA | GP14 |
 | SCL | GP15 |
 
-<img src="Pico/pinout/Pico%20X%20BMP280.png" alt="Ligação do BMP280 ao Pico" width="600">
+<img src="Pico/conexao/Pico_X_BMP280.svg" alt="Ligação do BMP280 ao Pico" width="600">
 
 ### DHT22
 
@@ -68,7 +72,7 @@ Os diagramas ficam em `Pico/pinout/`. A montagem abaixo é a mesma do [Datalogge
 | GND | GND |
 | Dados | GP16 |
 
-<img src="Pico/pinout/Pico%20X%20DHT22.png" alt="Ligação do DHT22 ao Pico" width="600">
+<img src="Pico/conexao/Pico_X_DHT22.svg" alt="Ligação do DHT22 ao Pico" width="600">
 
 ### OLED SSD1306 (128×64)
 
@@ -77,13 +81,17 @@ Os diagramas ficam em `Pico/pinout/`. A montagem abaixo é a mesma do [Datalogge
 | VCC | 3V3(OUT) |
 | GND | GND |
 | SDA | GP8 |
-| SCL | GP9 |
+| SCL ou SCK | GP9 |
 
 Fica no I2C0, separado do BMP280 (I2C1).
+
+<img src="Pico/conexao/Pico_X_OLED_SSD1306.svg" alt="Ligação do display OLED SSD1306 ao Pico" width="600">
 
 ### LDR
 
 `3V3 — LDR — GP26 (A0) — resistor 10 kΩ — GND`
+
+<img src="Pico/conexao/Pico_X_LDR.svg" alt="Ligação do LDR ao Pico" width="600">
 
 ### Cartão SD
 
@@ -96,13 +104,13 @@ Fica no I2C0, separado do BMP280 (I2C1).
 | SCK | GP10 |
 | CS | GP13 |
 
-<img src="Pico/pinout/Pico%20X%20SD%20Card.png" alt="Ligação do módulo de cartão SD ao Pico" width="600">
+<img src="Pico/conexao/Pico_X_Modulo_Cartao_Micro_SD.svg" alt="Ligação do módulo de cartão micro SD ao Pico" width="600">
 
 ### Alimentação externa
 
-Fonte de 5 V na VSYS através de um diodo Schottky (1N5819, datasheet em `Datasheet/`), que impede a fonte de alimentar a USB do computador quando as duas estão ligadas. O `Pico/medir_vsys.py` acompanha essa tensão.
+Bateria de lítio (3,7 V) ou fonte externa na VSYS através de um diodo Schottky (1N5819, datasheet em `Datasheet/1N5819.pdf`), que impede a alimentação externa de ser empurrada para a USB do computador quando as duas estão ligadas. O `Pico/medir_vsys.py` acompanha essa tensão.
 
-<img src="Pico/pinout/Pico%20X%20Battery.png" alt="Fonte de 5 V ligada à VSYS do Pico por um diodo" width="600">
+<img src="Pico/conexao/Pico_X_Bateria.svg" alt="Bateria de lítio ligada à VSYS do Pico por um diodo Schottky" width="600">
 
 ### Estabilidade da alimentação
 
@@ -111,6 +119,17 @@ Com display, DHT22 e SD ligados juntos, a montagem só ficou estável com:
 - **100 µF + 100 nF** em paralelo entre VCC e GND do DHT22;
 - **100 µF + 100 nF** em paralelo entre VCC e GND do módulo SD;
 - **470 µF** na linha de 3V3.
+
+### Botão
+
+| Botão | Pico |
+| --- | --- |
+| Terminal 1 | GND (pino 18) |
+| Terminal 2 | GP15 |
+
+Usado pelo `Pico/button.py`. Pull-up interno, ativo em nível baixo (pressionado = `False`).
+
+<img src="Pico/conexao/Pico_X_Botao.svg" alt="Ligação de um botão ao Pico" width="600">
 
 ### Controle de mídia
 
@@ -121,6 +140,10 @@ Com display, DHT22 e SD ligados juntos, a montagem só ficou estável com:
 | SCAN_NEXT_TRACK | GP13 |
 | VOLUME_DECREMENT | GP12 |
 | VOLUME_INCREMENT | GP11 |
+
+Cada botão liga o GPIO ao GND (pull-up interno, ativo em nível baixo).
+
+<img src="Pico/conexao/Pico_Multimidia.svg" alt="Ligação dos botões multimídia ao Pico" width="600">
 
 ## Licença
 

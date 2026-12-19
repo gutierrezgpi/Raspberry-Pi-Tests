@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  
+  <rect width="980" height="490" fill="#0d1117" />
+
+  
+  <text x="490" y="36" fill="#e6edf3" font-size="20" font-weight="bold" text-anchor="middle">Módulo Cartão MicroSD (com Regulador 3.3V) Pinout</text>
+  <text x="490" y="56" fill="#8b949e" font-size="12" text-anchor="middle">Interface SPI • Regulador AMS1117-3.3 + Conversor de Nível Lógico (4.5V–5.5V DC)</text>
+
+  
+  <g transform="translate(365, 85)">
+    
+    <rect x="0" y="0" width="260" height="335" rx="10" ry="10" fill="#184e77" stroke="#0d314d" stroke-width="3" />
+
+    
+    <circle cx="20" cy="20" r="9.5" fill="#d4af37" stroke="#b5952f" stroke-width="1.5" />
+    <circle cx="20" cy="20" r="5" fill="#0d1117" />
+
+    <circle cx="240" cy="20" r="9.5" fill="#d4af37" stroke="#b5952f" stroke-width="1.5" />
+    <circle cx="240" cy="20" r="5" fill="#0d1117" />
+
+    <circle cx="20" cy="315" r="9.5" fill="#d4af37" stroke="#b5952f" stroke-width="1.5" />
+    <circle cx="20" cy="315" r="5" fill="#0d1117" />
+
+    <circle cx="240" cy="315" r="9.5" fill="#d4af37" stroke="#b5952f" stroke-width="1.5" />
+    <circle cx="240" cy="315" r="5" fill="#0d1117" />
+
+    
+    <rect x="135" y="45" width="112" height="175" rx="4" fill="#c0c7d1" stroke="#8b949e" stroke-width="2" />
+    <rect x="148" y="60" width="86" height="145" rx="2" fill="#adb5bd" stroke="#6e7681" stroke-width="1" />
+    
+    <rect x="155" y="20" width="72" height="36" rx="3" fill="#21262d" stroke="#495057" stroke-width="1.5" />
+    <text x="191" y="42" fill="#ced4da" font-size="9" font-weight="bold" text-anchor="middle">MicroSD</text>
+    <text x="191" y="128" fill="#343a40" font-size="13" font-weight="bold" text-anchor="middle">SD CARD</text>
+    <text x="191" y="145" fill="#495057" font-size="9.5" font-weight="bold" text-anchor="middle">SLOT</text>
+
+    
+    <rect x="142" y="242" width="52" height="34" rx="2" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    
+    <rect x="152" y="234" width="32" height="8" fill="#c0c7d1" />
+    <rect x="146" y="276" width="10" height="8" fill="#c0c7d1" />
+    <rect x="163" y="276" width="10" height="8" fill="#c0c7d1" />
+    <rect x="180" y="276" width="10" height="8" fill="#c0c7d1" />
+    <text x="168" y="261" fill="#e6edf3" font-size="7.5" font-weight="bold" text-anchor="middle">AMS1117</text>
+    <text x="168" y="271" fill="#ff8787" font-size="7" font-weight="bold" text-anchor="middle">3.3V</text>
+
+    
+    <rect x="82" y="138" width="36" height="58" rx="2" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    <text x="100" y="164" fill="#adb5bd" font-size="6.5" font-weight="bold" text-anchor="middle">LVC125A</text>
+    <text x="100" y="175" fill="#6e7681" font-size="6" text-anchor="middle">Level</text>
+
+    
+    <rect x="206" y="248" width="18" height="10" fill="#8b6d3c" stroke="#5c4726" stroke-width="0.6" />
+    <rect x="206" y="266" width="18" height="10" fill="#8b6d3c" stroke="#5c4726" stroke-width="0.6" />
+    <rect x="88" y="75" width="16" height="8" fill="#2d333b" stroke="#8b949e" stroke-width="0.5" />
+    <rect x="88" y="92" width="16" height="8" fill="#2d333b" stroke="#8b949e" stroke-width="0.5" />
+
+    
+    
+    
+
+    
+    <circle cx="22" cy="55" r="8" fill="#d4af37" />
+    <circle cx="22" cy="55" r="3.8" fill="#0d1117" />
+    <text x="36" y="59" fill="#e6edf3" font-size="10" font-weight="bold">GND</text>
+
+    
+    <circle cx="22" cy="100" r="8" fill="#d4af37" />
+    <circle cx="22" cy="100" r="3.8" fill="#0d1117" />
+    <text x="36" y="104" fill="#e6edf3" font-size="10" font-weight="bold">VCC</text>
+
+    
+    <circle cx="22" cy="145" r="8" fill="#d4af37" />
+    <circle cx="22" cy="145" r="3.8" fill="#0d1117" />
+    <text x="36" y="149" fill="#e6edf3" font-size="10" font-weight="bold">MISO</text>
+
+    
+    <circle cx="22" cy="190" r="8" fill="#d4af37" />
+    <circle cx="22" cy="190" r="3.8" fill="#0d1117" />
+    <text x="36" y="194" fill="#e6edf3" font-size="10" font-weight="bold">MOSI</text>
+
+    
+    <circle cx="22" cy="235" r="8" fill="#d4af37" />
+    <circle cx="22" cy="235" r="3.8" fill="#0d1117" />
+    <text x="36" y="239" fill="#e6edf3" font-size="10" font-weight="bold">SCK</text>
+
+    
+    <circle cx="22" cy="280" r="8" fill="#d4af37" />
+    <circle cx="22" cy="280" r="3.8" fill="#0d1117" />
+    <text x="36" y="284" fill="#e6edf3" font-size="10" font-weight="bold">CS</text>
+  </g>
+
+  
+  
+
+  
+  <g transform="translate(0, 126)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#495057" />
+    <text x="239" y="19" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">GND</text>
+  </g>
+
+  
+  <g transform="translate(0, 171)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#c92a2a" />
+    <text x="239" y="19" fill="#ffffff" font-size="12.5" font-weight="bold" text-anchor="middle">VCC (5V In)</text>
+    <line x1="182" y1="14" x2="192" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="80" y="0" width="102" height="28" rx="3" fill="#e8590c" />
+    <text x="131" y="19" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">Reg. 3.3V (VSYS)</text>
+  </g>
+
+  
+  <g transform="translate(0, 216)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#ae3ec9" />
+    <text x="239" y="19" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">SPI MISO</text>
+    <line x1="182" y1="14" x2="192" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="92" y="0" width="90" height="28" rx="3" fill="#862e9c" />
+    <text x="137" y="19" fill="#f3d9fa" font-size="12" font-weight="bold" text-anchor="middle">SPI RX (DO)</text>
+  </g>
+
+  
+  <g transform="translate(0, 261)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#ae3ec9" />
+    <text x="239" y="19" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">SPI MOSI</text>
+    <line x1="182" y1="14" x2="192" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="92" y="0" width="90" height="28" rx="3" fill="#862e9c" />
+    <text x="137" y="19" fill="#f3d9fa" font-size="12" font-weight="bold" text-anchor="middle">SPI TX (DI)</text>
+  </g>
+
+  
+  <g transform="translate(0, 306)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#ae3ec9" />
+    <text x="239" y="19" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">SPI SCK</text>
+    <line x1="182" y1="14" x2="192" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="92" y="0" width="90" height="28" rx="3" fill="#862e9c" />
+    <text x="137" y="19" fill="#f3d9fa" font-size="12" font-weight="bold" text-anchor="middle">Clock (CLK)</text>
+  </g>
+
+  
+  <g transform="translate(0, 351)">
+    <line x1="322" y1="14" x2="379" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="294" y="0" width="28" height="28" rx="3" fill="#e6edf3" />
+    <text x="308" y="19" fill="#0d1117" font-size="13" font-weight="bold" text-anchor="middle">6</text>
+    <line x1="286" y1="14" x2="294" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="192" y="0" width="94" height="28" rx="3" fill="#ae3ec9" />
+    <text x="239" y="19" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">SPI CS</text>
+    <line x1="182" y1="14" x2="192" y2="14" stroke="#8b949e" stroke-width="2" />
+    <rect x="92" y="0" width="90" height="28" rx="3" fill="#862e9c" />
+    <text x="137" y="19" fill="#f3d9fa" font-size="12" font-weight="bold" text-anchor="middle">Chip Select</text>
+  </g>
+
+  
+  <g transform="translate(665, 118)">
+    <rect x="0" y="0" width="22" height="22" rx="3" fill="#c92a2a" />
+    <text x="32" y="16" fill="#c92a2a" font-size="14" font-weight="bold">Power (5V / VSYS)</text>
+
+    <rect x="0" y="34" width="22" height="22" rx="3" fill="#495057" />
+    <text x="32" y="50" fill="#8b949e" font-size="14" font-weight="bold">Ground</text>
+
+    <rect x="0" y="68" width="22" height="22" rx="3" fill="#ae3ec9" />
+    <text x="32" y="84" fill="#cc5de8" font-size="14" font-weight="bold">SPI (Default)</text>
+
+    <rect x="0" y="102" width="22" height="22" rx="3" fill="#e8590c" />
+    <text x="32" y="118" fill="#fd7e14" font-size="14" font-weight="bold">Nota de Tensão</text>
+
+    
+    <text x="0" y="164" fill="#e6edf3" font-size="12" font-weight="bold">Nota de Alimentação:</text>
+    <text x="0" y="182" fill="#8b949e" font-size="11.5">• Como possui o AMS1117-3.3,</text>
+    <text x="0" y="198" fill="#8b949e" font-size="11.5">  alimente o VCC em 5V (VBUS ou</text>
+    <text x="0" y="214" fill="#8b949e" font-size="11.5">  VSYS) — 3.3V direto pode</text>
+    <text x="0" y="230" fill="#8b949e" font-size="11.5">  ficar abaixo da queda do reg.</text>
+  </g>
+</svg>

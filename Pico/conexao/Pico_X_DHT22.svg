@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" width="1040" height="540" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  
+  <rect width="1040" height="540" fill="#0d1117" />
+
+  
+  <text x="520" y="36" fill="#e6edf3" font-size="20" font-weight="bold" text-anchor="middle">Raspberry Pi Pico + DHT22 (AM2302)</text>
+  <text x="520" y="56" fill="#8b949e" font-size="12" text-anchor="middle">DATA em GP16 (Pino 21) • Pull-up 4.7kΩ–10kΩ • Desacoplamento 100nF + 10µF–100µF em paralelo</text>
+
+  
+  <g transform="translate(120, 95)">
+    
+    <rect x="0" y="0" width="150" height="350" rx="8" ry="8" fill="#1e6b3a" stroke="#144d29" stroke-width="3" />
+
+    
+    <rect x="48" y="-12" width="54" height="26" rx="3" fill="#b8c0c8" stroke="#6e7681" stroke-width="1.5" />
+    <text x="75" y="34" fill="#d0f0d8" font-size="10" font-weight="bold" text-anchor="middle">USB</text>
+
+    
+    <circle cx="18" cy="18" r="10" fill="#d4af37" /><circle cx="18" cy="18" r="5" fill="#0d1117" />
+    <circle cx="132" cy="18" r="10" fill="#d4af37" /><circle cx="132" cy="18" r="5" fill="#0d1117" />
+    <circle cx="18" cy="332" r="10" fill="#d4af37" /><circle cx="18" cy="332" r="5" fill="#0d1117" />
+    <circle cx="132" cy="332" r="10" fill="#d4af37" /><circle cx="132" cy="332" r="5" fill="#0d1117" />
+
+    
+    <rect x="42" y="55" width="22" height="14" rx="2" fill="#e6edf3" stroke="#8b949e" />
+    <text x="53" y="81" fill="#d0f0d8" font-size="8" text-anchor="middle">BOOTSEL</text>
+
+    
+    <rect x="48" y="135" width="54" height="54" rx="3" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    <text x="75" y="160" fill="#8b949e" font-size="9" font-weight="bold" text-anchor="middle">RP2040</text>
+    <text x="75" y="172" fill="#6e7681" font-size="7" text-anchor="middle">ARM Cortex</text>
+
+    
+    <text x="75" y="250" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">Raspberry Pi</text>
+    <text x="75" y="267" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">Pico</text>
+
+    
+    
+    <circle cx="138" cy="120" r="6" fill="#d4af37" /><circle cx="138" cy="120" r="3" fill="#0d1117" />
+    
+    <circle cx="138" cy="162" r="6" fill="#d4af37" /><circle cx="138" cy="162" r="3" fill="#0d1117" />
+    
+    <circle cx="138" cy="295" r="6" fill="#d4af37" /><circle cx="138" cy="295" r="3" fill="#0d1117" />
+
+    
+    <rect x="155" y="108" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="167" y="124" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">38</text>
+    <rect x="183" y="108" width="76" height="24" rx="2" fill="#495057" />
+    <text x="221" y="124" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">GND</text>
+
+    
+    <rect x="155" y="150" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="167" y="166" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">36</text>
+    <rect x="183" y="150" width="76" height="24" rx="2" fill="#c92a2a" />
+    <text x="221" y="166" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">3V3(OUT)</text>
+
+    
+    <rect x="155" y="283" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="167" y="299" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">21</text>
+    <rect x="183" y="283" width="76" height="24" rx="2" fill="#51cf66" />
+    <text x="221" y="299" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">GP16</text>
+  </g>
+
+  
+  <g transform="translate(690, 118)">
+    
+    <rect x="35" y="0" width="205" height="260" rx="10" ry="10" fill="#f1f3f5" stroke="#ced4da" stroke-width="3" />
+
+    
+    <rect x="208" y="18" width="18" height="30" rx="9" fill="#0d1117" stroke="#adb5bd" stroke-width="2" />
+
+    
+    <g fill="#ced4da" stroke="#adb5bd" stroke-width="0.8">
+      <rect x="108" y="38" width="17" height="17" rx="2" /><rect x="133" y="38" width="17" height="17" rx="2" /><rect x="158" y="38" width="17" height="17" rx="2" />
+      <rect x="108" y="62" width="17" height="17" rx="2" /><rect x="133" y="62" width="17" height="17" rx="2" /><rect x="158" y="62" width="17" height="17" rx="2" />
+      <rect x="108" y="86" width="17" height="17" rx="2" /><rect x="133" y="86" width="17" height="17" rx="2" /><rect x="158" y="86" width="17" height="17" rx="2" />
+      <rect x="108" y="110" width="17" height="17" rx="2" /><rect x="133" y="110" width="17" height="17" rx="2" /><rect x="158" y="110" width="17" height="17" rx="2" />
+      <rect x="108" y="134" width="17" height="17" rx="2" /><rect x="133" y="134" width="17" height="17" rx="2" /><rect x="158" y="134" width="17" height="17" rx="2" />
+    </g>
+
+    <text x="142" y="198" fill="#212529" font-size="18" font-weight="bold" text-anchor="middle">DHT22</text>
+    <text x="142" y="218" fill="#495057" font-size="11" font-weight="bold" text-anchor="middle">AM2302 • 3.3V</text>
+
+    
+    
+    <rect x="10" y="40" width="25" height="8" rx="2" fill="#adb5bd" />
+    <circle cx="14" cy="44" r="6" fill="#d4af37" /><circle cx="14" cy="44" r="3" fill="#0d1117" />
+    <text x="45" y="48" fill="#212529" font-size="10" font-weight="bold">1. VCC</text>
+
+    
+    <rect x="10" y="92" width="25" height="8" rx="2" fill="#adb5bd" />
+    <circle cx="14" cy="96" r="6" fill="#d4af37" /><circle cx="14" cy="96" r="3" fill="#0d1117" />
+    <text x="45" y="100" fill="#212529" font-size="10" font-weight="bold">2. DATA</text>
+
+    
+    <rect x="10" y="144" width="25" height="8" rx="2" fill="#adb5bd" />
+    <circle cx="14" cy="148" r="6" fill="#d4af37" /><circle cx="14" cy="148" r="3" fill="#0d1117" />
+    <text x="45" y="152" fill="#6c757d" font-size="10" font-weight="bold">3. NC</text>
+
+    
+    <rect x="10" y="200" width="25" height="8" rx="2" fill="#adb5bd" />
+    <circle cx="14" cy="204" r="6" fill="#d4af37" /><circle cx="14" cy="204" r="3" fill="#0d1117" />
+    <text x="45" y="208" fill="#212529" font-size="10" font-weight="bold">4. GND</text>
+  </g>
+
+  
+  
+  <path d="M 379 257 L 420 257 L 420 162 L 704 162" fill="none" stroke="#e03131" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M 379 215 L 400 215 L 400 322 L 704 322" fill="none" stroke="#868e96" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M 379 390 L 620 390 L 620 214 L 704 214" fill="none" stroke="#51cf66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  
+  <g>
+    <line x1="475" y1="162" x2="475" y2="232" stroke="#ced4da" stroke-width="2.5" />
+    <line x1="461" y1="232" x2="489" y2="232" stroke="#ffd43b" stroke-width="3.5" />
+    <text x="452" y="227" fill="#ffd43b" font-size="11" font-weight="bold">+</text>
+    <path d="M 461 246 Q 475 236 489 246" fill="none" stroke="#ffd43b" stroke-width="3.5" />
+    <line x1="475" y1="241" x2="475" y2="322" stroke="#ced4da" stroke-width="2.5" />
+    <circle cx="475" cy="162" r="4" fill="#e03131" />
+    <circle cx="475" cy="322" r="4" fill="#868e96" />
+    <text x="475" y="148" fill="#ffd43b" font-size="10" font-weight="bold" text-anchor="middle">10µF–100µF</text>
+    <text x="475" y="340" fill="#8b949e" font-size="9" text-anchor="middle">Eletrolítico</text>
+  </g>
+
+  
+  <g>
+    <line x1="545" y1="162" x2="545" y2="232" stroke="#ced4da" stroke-width="2.5" />
+    <line x1="531" y1="232" x2="559" y2="232" stroke="#4dabf7" stroke-width="3.5" />
+    <line x1="531" y1="244" x2="559" y2="244" stroke="#4dabf7" stroke-width="3.5" />
+    <line x1="545" y1="244" x2="545" y2="322" stroke="#ced4da" stroke-width="2.5" />
+    <circle cx="545" cy="162" r="4" fill="#e03131" />
+    <circle cx="545" cy="322" r="4" fill="#868e96" />
+    <text x="545" y="148" fill="#4dabf7" font-size="10" font-weight="bold" text-anchor="middle">100nF</text>
+    <text x="545" y="340" fill="#8b949e" font-size="9" text-anchor="middle">Cerâmico</text>
+  </g>
+
+  
+  <g>
+    <line x1="655" y1="162" x2="655" y2="174" stroke="#e8590c" stroke-width="3" />
+    <rect x="643" y="174" width="24" height="28" rx="3" fill="#e8590c" />
+    <text x="655" y="192" fill="#ffffff" font-size="9" font-weight="bold" text-anchor="middle">R</text>
+    <line x1="655" y1="202" x2="655" y2="214" stroke="#e8590c" stroke-width="3" />
+    <circle cx="655" cy="162" r="4" fill="#e03131" />
+    <circle cx="655" cy="214" r="4" fill="#51cf66" />
+    <text x="655" y="148" fill="#fd7e14" font-size="10" font-weight="bold" text-anchor="middle">4.7k–10kΩ</text>
+  </g>
+
+  
+  <g transform="translate(655, 420)">
+    <line x1="0" y1="0" x2="28" y2="0" stroke="#e03131" stroke-width="4" />
+    <text x="36" y="4" fill="#e6edf3" font-size="12">3.3V (Pino 36 → VCC)</text>
+
+    <line x1="0" y1="20" x2="28" y2="20" stroke="#51cf66" stroke-width="4" />
+    <text x="36" y="24" fill="#e6edf3" font-size="12">DATA (GP16 / Pino 21 → Pino 2)</text>
+
+    <line x1="0" y1="40" x2="28" y2="40" stroke="#868e96" stroke-width="4" />
+    <text x="36" y="44" fill="#e6edf3" font-size="12">GND (Pino 38 → GND)</text>
+
+    <rect x="3" y="54" width="22" height="12" rx="2" fill="#e8590c" />
+    <text x="36" y="64" fill="#fd7e14" font-size="12">Pull-up 4.7kΩ–10kΩ (VCC ↔ DATA)</text>
+
+    <rect x="3" y="74" width="22" height="12" rx="2" fill="#4dabf7" />
+    <text x="36" y="84" fill="#74c0fc" font-size="12">100nF Cerâmico + 10–100µF Eletrolítico (VCC ↔ GND)</text>
+  </g>
+</svg>

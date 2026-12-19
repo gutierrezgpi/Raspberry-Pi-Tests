@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 700" width="1220" height="700" font-family="Segoe UI, Arial, Helvetica, DejaVu Sans, sans-serif">
+  
+  <rect width="1220" height="700" fill="#0d1117" />
+
+  
+  <text x="610" y="38" fill="#e6edf3" font-size="20" font-weight="bold" text-anchor="middle">Raspberry Pi Pico + Módulo MicroSD (SPI1)</text>
+  <text x="610" y="58" fill="#8b949e" font-size="12" text-anchor="middle">GP10 (SCK) • GP11 (TX / MOSI) • GP12 (RX / MISO) • GP13 (CSn / CS) • VCC em VSYS (Pino 39)</text>
+
+  
+  
+  <g transform="translate(404, 95)">
+    <rect x="0" y="0" width="150" height="370" rx="8" ry="8" fill="#1e6b3a" stroke="#144d29" stroke-width="3" />
+    <rect x="48" y="-12" width="54" height="26" rx="3" fill="#b8c0c8" stroke="#6e7681" stroke-width="1.5" />
+    <text x="75" y="34" fill="#d0f0d8" font-size="10" font-weight="bold" text-anchor="middle">USB</text>
+
+    
+    <circle cx="18" cy="18" r="10" fill="#d4af37" /><circle cx="18" cy="18" r="5" fill="#0d1117" />
+    <circle cx="132" cy="18" r="10" fill="#d4af37" /><circle cx="132" cy="18" r="5" fill="#0d1117" />
+    <circle cx="18" cy="352" r="10" fill="#d4af37" /><circle cx="18" cy="352" r="5" fill="#0d1117" />
+    <circle cx="132" cy="352" r="10" fill="#d4af37" /><circle cx="132" cy="352" r="5" fill="#0d1117" />
+
+    
+    <rect x="42" y="55" width="22" height="14" rx="2" fill="#e6edf3" stroke="#8b949e" />
+    <text x="53" y="81" fill="#d0f0d8" font-size="8" text-anchor="middle">BOOTSEL</text>
+
+    
+    <rect x="48" y="135" width="54" height="54" rx="3" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    <text x="75" y="160" fill="#8b949e" font-size="9" font-weight="bold" text-anchor="middle">RP2040</text>
+    <text x="75" y="172" fill="#6e7681" font-size="7" text-anchor="middle">ARM Cortex</text>
+
+    
+    <text x="75" y="255" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">Raspberry Pi</text>
+    <text x="75" y="272" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">Pico</text>
+  </g>
+
+  
+  <g transform="translate(910, 120)">
+    <rect x="0" y="0" width="268" height="310" rx="10" ry="10" fill="#184e77" stroke="#0d314d" stroke-width="3" />
+
+    
+    <circle cx="18" cy="18" r="8" fill="#d4af37" /><circle cx="18" cy="18" r="4" fill="#0d1117" />
+    <circle cx="250" cy="18" r="8" fill="#d4af37" /><circle cx="250" cy="18" r="4" fill="#0d1117" />
+    <circle cx="18" cy="292" r="8" fill="#d4af37" /><circle cx="18" cy="292" r="4" fill="#0d1117" />
+    <circle cx="250" cy="292" r="8" fill="#d4af37" /><circle cx="250" cy="292" r="4" fill="#0d1117" />
+
+    
+    <rect x="170" y="16" width="62" height="34" rx="3" fill="#21262d" stroke="#495057" stroke-width="1.5" />
+    <text x="201" y="32" fill="#ced4da" font-size="8.5" font-weight="bold" text-anchor="middle">MicroSD</text>
+
+    
+    <rect x="148" y="42" width="106" height="162" rx="4" fill="#c0c7d1" stroke="#8b949e" stroke-width="2" />
+    <rect x="160" y="56" width="82" height="134" rx="2" fill="#adb5bd" stroke="#6e7681" stroke-width="1" />
+    <text x="201" y="120" fill="#343a40" font-size="12" font-weight="bold" text-anchor="middle">SD CARD</text>
+    <text x="201" y="137" fill="#495057" font-size="9" font-weight="bold" text-anchor="middle">SLOT</text>
+
+    
+    <rect x="155" y="232" width="56" height="32" rx="2" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    <rect x="167" y="224" width="32" height="8" fill="#c0c7d1" />
+    <rect x="159" y="264" width="10" height="8" fill="#c0c7d1" />
+    <rect x="178" y="264" width="10" height="8" fill="#c0c7d1" />
+    <rect x="197" y="264" width="10" height="8" fill="#c0c7d1" />
+    <text x="183" y="246" fill="#e6edf3" font-size="7.5" font-weight="bold" text-anchor="middle">AMS1117</text>
+    <text x="183" y="257" fill="#ff8787" font-size="7" font-weight="bold" text-anchor="middle">3.3V</text>
+
+    
+    <rect x="94" y="126" width="44" height="58" rx="2" fill="#21262d" stroke="#484f58" stroke-width="1.5" />
+    <text x="116" y="152" fill="#adb5bd" font-size="7" font-weight="bold" text-anchor="middle">LVC125A</text>
+    <text x="116" y="165" fill="#8b949e" font-size="6.5" text-anchor="middle">Level</text>
+
+    
+    <rect x="220" y="238" width="16" height="8" fill="#8b6d3c" stroke="#5c4726" stroke-width="0.6" />
+    <rect x="220" y="254" width="16" height="8" fill="#8b6d3c" stroke="#5c4726" stroke-width="0.6" />
+  </g>
+
+  
+  
+  
+  
+  <g id="wires" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M 661 252 L 772 252 L 772 166 L 932 166" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 661 252 L 772 252 L 772 166 L 932 166" stroke="#a1a1aa" stroke-width="4.2" />
+
+    
+    <path d="M 713 210 L 932 210" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 713 210 L 932 210" stroke="#ef4444" stroke-width="4.2" />
+
+    
+    <path d="M 168 310 L 128 310 L 128 498 L 806 498 L 806 342 L 932 342" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 168 310 L 128 310 L 128 498 L 806 498 L 806 342 L 932 342" stroke="#facc15" stroke-width="4.2" />
+
+    
+    <path d="M 168 350 L 104 350 L 104 522 L 832 522 L 832 298 L 932 298" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 168 350 L 104 350 L 104 522 L 832 522 L 832 298 L 932 298" stroke="#22d3ee" stroke-width="4.2" />
+
+    
+    <path d="M 168 390 L 80 390 L 80 546 L 858 546 L 858 254 L 932 254" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 168 390 L 80 390 L 80 546 L 858 546 L 858 254 L 932 254" stroke="#4ade80" stroke-width="4.2" />
+
+    
+    <path d="M 168 430 L 56 430 L 56 570 L 884 570 L 884 386 L 932 386" stroke="#0d1117" stroke-width="8.5" />
+    <path d="M 168 430 L 56 430 L 56 570 L 884 570 L 884 386 L 932 386" stroke="#e879f9" stroke-width="4.2" />
+  </g>
+
+  
+  <g transform="translate(404, 95)">
+    
+    <line x1="144" y1="115" x2="262" y2="115" stroke="#8b949e" stroke-width="2" />
+    <line x1="144" y1="157" x2="183" y2="157" stroke="#8b949e" stroke-width="2" />
+
+    
+    <circle cx="138" cy="115" r="7" fill="#ef4444" />
+    <circle cx="138" cy="115" r="5" fill="#d4af37" /><circle cx="138" cy="115" r="2.5" fill="#0d1117" />
+    <circle cx="138" cy="157" r="7" fill="#a1a1aa" />
+    <circle cx="138" cy="157" r="5" fill="#d4af37" /><circle cx="138" cy="157" r="2.5" fill="#0d1117" />
+
+    
+    <rect x="155" y="103" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="167" y="119" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">39</text>
+    <rect x="183" y="103" width="74" height="24" rx="2" fill="#b91c1c" />
+    <text x="220" y="119" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">VSYS</text>
+    <rect x="261" y="103" width="48" height="24" rx="2" fill="#ef4444" />
+    <text x="285" y="119" fill="#0d1117" font-size="10.5" font-weight="bold" text-anchor="middle">VCC</text>
+
+    
+    <rect x="155" y="145" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="167" y="161" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">38</text>
+    <rect x="183" y="145" width="74" height="24" rx="2" fill="#a1a1aa" />
+    <text x="220" y="161" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">GND</text>
+
+    
+    <line x1="-180" y1="215" x2="6" y2="215" stroke="#8b949e" stroke-width="2" />
+    <line x1="-180" y1="255" x2="6" y2="255" stroke="#8b949e" stroke-width="2" />
+    <line x1="-180" y1="295" x2="6" y2="295" stroke="#8b949e" stroke-width="2" />
+    <line x1="-180" y1="335" x2="6" y2="335" stroke="#8b949e" stroke-width="2" />
+
+    
+    <circle cx="12" cy="215" r="7" fill="#facc15" />
+    <circle cx="12" cy="215" r="5" fill="#d4af37" /><circle cx="12" cy="215" r="2.5" fill="#0d1117" />
+    <circle cx="12" cy="255" r="7" fill="#22d3ee" />
+    <circle cx="12" cy="255" r="5" fill="#d4af37" /><circle cx="12" cy="255" r="2.5" fill="#0d1117" />
+    <circle cx="12" cy="295" r="7" fill="#4ade80" />
+    <circle cx="12" cy="295" r="5" fill="#d4af37" /><circle cx="12" cy="295" r="2.5" fill="#0d1117" />
+    <circle cx="12" cy="335" r="7" fill="#e879f9" />
+    <circle cx="12" cy="335" r="5" fill="#d4af37" /><circle cx="12" cy="335" r="2.5" fill="#0d1117" />
+
+    
+    <rect x="-29" y="203" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="-17" y="219" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">14</text>
+    <rect x="-91" y="203" width="58" height="24" rx="2" fill="#2b8a3e" />
+    <text x="-62" y="219" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">GP10</text>
+    <rect x="-175" y="203" width="80" height="24" rx="2" fill="#1f2937" stroke="#facc15" stroke-width="1.2" />
+    <text x="-135" y="219" fill="#e6edf3" font-size="10.5" font-weight="bold" text-anchor="middle">SPI1 SCK</text>
+    <rect x="-236" y="203" width="57" height="24" rx="2" fill="#facc15" />
+    <text x="-207.5" y="219" fill="#0d1117" font-size="10.5" font-weight="bold" text-anchor="middle">SCK</text>
+
+    
+    <rect x="-29" y="243" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="-17" y="259" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">15</text>
+    <rect x="-91" y="243" width="58" height="24" rx="2" fill="#2b8a3e" />
+    <text x="-62" y="259" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">GP11</text>
+    <rect x="-175" y="243" width="80" height="24" rx="2" fill="#1f2937" stroke="#22d3ee" stroke-width="1.2" />
+    <text x="-135" y="259" fill="#e6edf3" font-size="10.5" font-weight="bold" text-anchor="middle">SPI1 TX</text>
+    <rect x="-236" y="243" width="57" height="24" rx="2" fill="#22d3ee" />
+    <text x="-207.5" y="259" fill="#0d1117" font-size="10.5" font-weight="bold" text-anchor="middle">MOSI</text>
+
+    
+    <rect x="-29" y="283" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="-17" y="299" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">16</text>
+    <rect x="-91" y="283" width="58" height="24" rx="2" fill="#2b8a3e" />
+    <text x="-62" y="299" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">GP12</text>
+    <rect x="-175" y="283" width="80" height="24" rx="2" fill="#1f2937" stroke="#4ade80" stroke-width="1.2" />
+    <text x="-135" y="299" fill="#e6edf3" font-size="10.5" font-weight="bold" text-anchor="middle">SPI1 RX</text>
+    <rect x="-236" y="283" width="57" height="24" rx="2" fill="#4ade80" />
+    <text x="-207.5" y="299" fill="#0d1117" font-size="10.5" font-weight="bold" text-anchor="middle">MISO</text>
+
+    
+    <rect x="-29" y="323" width="24" height="24" rx="2" fill="#e6edf3" />
+    <text x="-17" y="339" fill="#0d1117" font-size="11" font-weight="bold" text-anchor="middle">17</text>
+    <rect x="-91" y="323" width="58" height="24" rx="2" fill="#2b8a3e" />
+    <text x="-62" y="339" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">GP13</text>
+    <rect x="-175" y="323" width="80" height="24" rx="2" fill="#1f2937" stroke="#e879f9" stroke-width="1.2" />
+    <text x="-135" y="339" fill="#e6edf3" font-size="10.5" font-weight="bold" text-anchor="middle">SPI1 CSn</text>
+    <rect x="-236" y="323" width="57" height="24" rx="2" fill="#e879f9" />
+    <text x="-207.5" y="339" fill="#0d1117" font-size="10.5" font-weight="bold" text-anchor="middle">CS</text>
+  </g>
+
+  
+  <g transform="translate(910, 120)">
+    
+    
+    <circle cx="22" cy="46" r="8.5" fill="#a1a1aa" />
+    <circle cx="22" cy="46" r="6" fill="#d4af37" /><circle cx="22" cy="46" r="3" fill="#0d1117" />
+    <rect x="36" y="35" width="46" height="22" rx="3" fill="#a1a1aa" />
+    <text x="59" y="50" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">GND</text>
+
+    
+    <circle cx="22" cy="90" r="8.5" fill="#ef4444" />
+    <circle cx="22" cy="90" r="6" fill="#d4af37" /><circle cx="22" cy="90" r="3" fill="#0d1117" />
+    <rect x="36" y="79" width="46" height="22" rx="3" fill="#ef4444" />
+    <text x="59" y="94" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">VCC</text>
+
+    
+    <circle cx="22" cy="134" r="8.5" fill="#4ade80" />
+    <circle cx="22" cy="134" r="6" fill="#d4af37" /><circle cx="22" cy="134" r="3" fill="#0d1117" />
+    <rect x="36" y="123" width="46" height="22" rx="3" fill="#4ade80" />
+    <text x="59" y="138" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">MISO</text>
+
+    
+    <circle cx="22" cy="178" r="8.5" fill="#22d3ee" />
+    <circle cx="22" cy="178" r="6" fill="#d4af37" /><circle cx="22" cy="178" r="3" fill="#0d1117" />
+    <rect x="36" y="167" width="46" height="22" rx="3" fill="#22d3ee" />
+    <text x="59" y="182" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">MOSI</text>
+
+    
+    <circle cx="22" cy="222" r="8.5" fill="#facc15" />
+    <circle cx="22" cy="222" r="6" fill="#d4af37" /><circle cx="22" cy="222" r="3" fill="#0d1117" />
+    <rect x="36" y="211" width="46" height="22" rx="3" fill="#facc15" />
+    <text x="59" y="226" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">SCK</text>
+
+    
+    <circle cx="22" cy="266" r="8.5" fill="#e879f9" />
+    <circle cx="22" cy="266" r="6" fill="#d4af37" /><circle cx="22" cy="266" r="3" fill="#0d1117" />
+    <rect x="36" y="255" width="46" height="22" rx="3" fill="#e879f9" />
+    <text x="59" y="270" fill="#0d1117" font-size="10" font-weight="bold" text-anchor="middle">CS</text>
+  </g>
+
+  
+  <g transform="translate(185, 602)">
+    <rect x="0" y="0" width="850" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+
+    
+    <line x1="28" y1="24" x2="58" y2="24" stroke="#ef4444" stroke-width="4.5" stroke-linecap="round" />
+    <text x="70" y="28" fill="#e6edf3" font-size="12">VSYS (Pino 39 → VCC)</text>
+
+    <line x1="28" y1="49" x2="58" y2="49" stroke="#a1a1aa" stroke-width="4.5" stroke-linecap="round" />
+    <text x="70" y="53" fill="#e6edf3" font-size="12">GND (Pino 38 → GND)</text>
+
+    
+    <line x1="256" y1="24" x2="286" y2="24" stroke="#facc15" stroke-width="4.5" stroke-linecap="round" />
+    <text x="298" y="28" fill="#e6edf3" font-size="12">GP10 / SPI1 SCK (Pino 14 → SCK)</text>
+
+    <line x1="256" y1="49" x2="286" y2="49" stroke="#22d3ee" stroke-width="4.5" stroke-linecap="round" />
+    <text x="298" y="53" fill="#e6edf3" font-size="12">GP11 / SPI1 TX (Pino 15 → MOSI)</text>
+
+    
+    <line x1="558" y1="24" x2="588" y2="24" stroke="#4ade80" stroke-width="4.5" stroke-linecap="round" />
+    <text x="600" y="28" fill="#e6edf3" font-size="12">GP12 / SPI1 RX (Pino 16 → MISO)</text>
+
+    <line x1="558" y1="49" x2="588" y2="49" stroke="#e879f9" stroke-width="4.5" stroke-linecap="round" />
+    <text x="600" y="53" fill="#e6edf3" font-size="12">GP13 / SPI1 CSn (Pino 17 → CS)</text>
+  </g>
+</svg>

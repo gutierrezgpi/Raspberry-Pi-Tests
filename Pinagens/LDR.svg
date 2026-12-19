@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" width="800" height="610" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  
+  <rect width="800" height="610" fill="#0d1117" />
+
+  
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161b22" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="800" height="610" fill="url(#grid)" />
+
+  
+  <text x="400" y="42" fill="#e6edf3" font-size="22" font-weight="bold" text-anchor="middle">Esquema Elétrico: LDR + Resistor 10 kΩ</text>
+  <text x="400" y="66" fill="#8b949e" font-size="13" text-anchor="middle">Divisor de Tensão • Entrada: 3,3V • Saída de Sinal Analógico (Vout)</text>
+
+  
+  <g transform="translate(80, 92)">
+    
+    <circle cx="140" cy="30" r="7" fill="#0d1117" stroke="#e03131" stroke-width="3" />
+    <text x="140" y="12" fill="#ff6b6b" font-size="15" font-weight="bold" text-anchor="middle">3,3V (VCC)</text>
+
+    
+    <line x1="140" y1="37" x2="140" y2="95" stroke="#e03131" stroke-width="3.5" />
+
+    
+    <g>
+      <circle cx="140" cy="145" r="46" fill="#161b22" stroke="#ffd43b" stroke-width="3" />
+      <polyline points="140,95 140,113 124,120 156,132 124,145 156,158 124,170 140,177 140,195" fill="none" stroke="#e6edf3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+      <g stroke="#ffd43b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="65" y1="100" x2="90" y2="122" />
+        <polyline points="81,122 90,122 89,113" fill="none" />
+        <line x1="55" y1="118" x2="80" y2="140" />
+        <polyline points="71,140 80,140 79,131" fill="none" />
+      </g>
+      <text x="200" y="140" fill="#ffd43b" font-size="15" font-weight="bold">LDR</text>
+      <text x="200" y="159" fill="#8b949e" font-size="12">(Fotorresistor)</text>
+    </g>
+
+    
+    <line x1="140" y1="195" x2="140" y2="245" stroke="#51cf66" stroke-width="3.5" />
+
+    
+    <circle cx="140" cy="245" r="6" fill="#51cf66" />
+    <line x1="140" y1="245" x2="235" y2="245" stroke="#51cf66" stroke-width="3.5" />
+    <circle cx="242" cy="245" r="7" fill="#0d1117" stroke="#51cf66" stroke-width="3" />
+    <text x="260" y="242" fill="#51cf66" font-size="15" font-weight="bold">Vout (Sinal)</text>
+    <text x="260" y="260" fill="#8b949e" font-size="11.5">0V a 3,3V (ADC / GP26)</text>
+
+    
+    <line x1="140" y1="245" x2="140" y2="290" stroke="#868e96" stroke-width="3.5" />
+
+    
+    <polyline points="140,290 140,305 124,312 156,324 124,336 156,348 124,360 156,372 140,379 140,395" fill="none" stroke="#4dabf7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="172" y="340" fill="#4dabf7" font-size="15" font-weight="bold">R1 = 10 kΩ</text>
+    <text x="172" y="357" fill="#8b949e" font-size="11.5">(Pull-down)</text>
+
+    
+    <line x1="140" y1="395" x2="140" y2="418" stroke="#868e96" stroke-width="3.5" />
+
+    
+    <line x1="112" y1="418" x2="168" y2="418" stroke="#868e96" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="122" y1="427" x2="158" y2="427" stroke="#868e96" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="132" y1="436" x2="148" y2="436" stroke="#868e96" stroke-width="3.5" stroke-linecap="round" />
+    <text x="140" y="464" fill="#8b949e" font-size="14" font-weight="bold" text-anchor="middle">GND (0V)</text>
+  </g>
+
+  
+  <g transform="translate(465, 115)">
+    
+    <rect x="0" y="0" width="285" height="175" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    <text x="18" y="28" fill="#e6edf3" font-size="13.5" font-weight="bold">FUNCIONAMENTO</text>
+    <line x1="18" y1="38" x2="267" y2="38" stroke="#30363d" stroke-width="1" />
+
+    <text x="18" y="64" fill="#ffd43b" font-size="12.5" font-weight="bold">• Com mais luz (claro):</text>
+    <text x="28" y="83" fill="#c9d1d9" font-size="12">Resistência do LDR diminui</text>
+    <text x="28" y="100" fill="#51cf66" font-size="12">Vout aumenta (próximo de 3,3V)</text>
+
+    <text x="18" y="128" fill="#8b949e" font-size="12.5" font-weight="bold">• Com menos luz (escuro):</text>
+    <text x="28" y="147" fill="#c9d1d9" font-size="12">Resistência do LDR aumenta</text>
+    <text x="28" y="164" fill="#ff6b6b" font-size="12">Vout diminui (próximo de 0V)</text>
+
+    
+    <rect x="0" y="198" width="285" height="115" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    <text x="18" y="226" fill="#e6edf3" font-size="13.5" font-weight="bold">FÓRMULA DO DIVISOR</text>
+    <line x1="18" y1="236" x2="267" y2="236" stroke="#30363d" stroke-width="1" />
+
+    <text x="18" y="278" fill="#e6edf3" font-size="16" font-weight="bold">Vout = 3,3V ×</text>
+    <line x1="145" y1="272" x2="258" y2="272" stroke="#e6edf3" stroke-width="1.5" />
+    <text x="201" y="264" fill="#4dabf7" font-size="14" font-weight="bold" text-anchor="middle">10 kΩ</text>
+    <text x="201" y="291" fill="#c9d1d9" font-size="13" text-anchor="middle">R_LDR + 10 kΩ</text>
+
+    
+    <rect x="0" y="336" width="285" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    <text x="18" y="362" fill="#e6edf3" font-size="12.5" font-weight="bold">Conexão no Raspberry Pi Pico:</text>
+    <text x="18" y="382" fill="#8b949e" font-size="11.5">VCC → Pino 36 (3V3) • GND → Pino 33 (AGND)</text>
+    <text x="18" y="398" fill="#51cf66" font-size="11.5">Vout → Pino 31 (GP26 / ADC0)</text>
+  </g>
+</svg>

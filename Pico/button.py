@@ -1,7 +1,10 @@
 '''
 Pinout
 
-3.3V ---- [Button] ---- [GP15]
+GND ---- [Button] ---- [GP15]
+
+Ativo em nível baixo: pull-up interno, botão pressionado = False.
+Diagrama: Pico/conexao/Pico_X_Botao.svg
 '''
 
 import time
@@ -10,10 +13,10 @@ import digitalio
 
 button = digitalio.DigitalInOut(board.GP15)
 button.direction = digitalio.Direction.INPUT
-button.pull = digitalio.Pull.DOWN
+button.pull = digitalio.Pull.UP
 
 while True:
-    if button.value:
+    if not button.value:
         print(f"[{time.monotonic()}] Botão pressionado!")
         time.sleep(0.2)
     else:
