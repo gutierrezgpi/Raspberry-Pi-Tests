@@ -9,6 +9,7 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
   <img src="Imagens/BMP280.webp" alt="Sensor BMP280" width="160">
   <img src="Imagens/DHT22.webp" alt="Sensor DHT22" width="160">
   <img src="Imagens/LDR.webp" alt="Sensor de luz LDR" width="160">
+  <img src="Imagens/Termistor_NTC_10k.webp" alt="Termistor NTC 10k" width="160">
   <img src="Imagens/Modulo_Cartao_Micro_SD.webp" alt="Módulo de cartão micro SD" width="160">
   <img src="Imagens/OLED_SSD1306.webp" alt="Display OLED SSD1306 128×64" width="160">
 </p>
@@ -17,16 +18,16 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
 
 | Pasta / arquivo | O que faz |
 | --- | --- |
-| `Pico/bmp_280.py`, `dht_22.py` | Leitura de temperatura, pressão e umidade |
-| `Pico/ldr_sensor.py`, `thermistor_sensor.py` | Luz (LDR) e temperatura (termistor NTC 10k) por entrada analógica |
-| `Pico/board_temperature.py` | Temperatura interna do RP2040 |
+| `Pico/bmp280.py`, `dht22.py` | Leitura de temperatura, pressão e umidade |
+| `Pico/ldr.py`, `termistor.py` | Luz (LDR) e temperatura (termistor NTC 10k) por entrada analógica |
+| `Pico/temperatura_placa.py` | Temperatura interna do RP2040 |
 | `Pico/medir_vsys.py` | Tensão de alimentação (VSYS) com média móvel simples e exponencial |
-| `Pico/sd_card.py` | Gravação em cartão micro SD |
+| `Pico/cartao_sd.py` | Gravação em cartão micro SD |
 | `Pico/oled_ssd1306.py` | Display OLED SSD1306 128×64 por I2C |
-| `Pico/datetime*.py`, `timestamp.py` | Data, hora e carimbo de tempo |
-| `Pico/button.py`, `board_led_*.py` | Botão e LED da placa |
-| `Pico/keyboard_*.py` | Pico como teclado USB (HID), com layout brasileiro em `adafruit_hid/keyboard_layout_br.py` |
-| `Pico/media_control.py` | Botões físicos de mídia (play/pause, faixa, volume) |
+| `Pico/data_hora*.py`, `carimbo_tempo.py` | Data, hora e carimbo de tempo |
+| `Pico/botao.py`, `led_placa_*.py` | Botão e LED da placa |
+| `Pico/teclado_*.py` | Pico como teclado USB (HID), com layout brasileiro em `adafruit_hid/keyboard_layout_br.py` |
+| `Pico/controle_midia.py` | Botões físicos de mídia (play/pause, faixa, volume) |
 | `Serial/` | Troca de dados entre o Pico e o computador pela USB (`usb_cdc`), com leitores para Linux e Windows |
 | `Datasheet/` | Datasheets dos componentes usados |
 | `Imagens/` | Fotos dos componentes |
@@ -93,6 +94,14 @@ Fica no I2C0, separado do BMP280 (I2C1).
 
 <img src="Pico/conexao/Pico_X_LDR.svg" alt="Ligação do LDR ao Pico" width="600">
 
+### Termistor NTC 10k
+
+`3V3 — resistor 10 kΩ — GP27 (A1) — termistor NTC 10 kΩ — GND`
+
+O divisor é o inverso do LDR: o resistor fixo fica no 3V3 e o termistor no GND. O `Pico/termistor.py` calcula a resistência do NTC a partir da tensão em GP27 e converte em temperatura pela equação do parâmetro β (β = 3950, R₀ = 10 kΩ a 25 °C).
+
+<img src="Pico/conexao/Pico_X_Termistor_NTC_10k.svg" alt="Ligação do termistor NTC 10k ao Pico" width="600">
+
 ### Cartão SD
 
 | SD | Pico |
@@ -127,9 +136,13 @@ Com display, DHT22 e SD ligados juntos, a montagem só ficou estável com:
 | Terminal 1 | GND (pino 18) |
 | Terminal 2 | GP15 |
 
-Usado pelo `Pico/button.py`. Pull-up interno, ativo em nível baixo (pressionado = `False`).
+Usado pelo `Pico/botao.py`. Pull-up interno, ativo em nível baixo (pressionado = `False`).
 
 <img src="Pico/conexao/Pico_X_Botao.svg" alt="Ligação de um botão ao Pico" width="600">
+
+### LED da placa
+
+O `Pico/led_placa_piscar.py` pisca e o `Pico/led_placa_brilho.py` varia o brilho (PWM) do LED verde que já vem soldado no Pico (`board.LED`, ligado ao GP25 internamente). Não precisa de nenhuma ligação.
 
 ### Controle de mídia
 
@@ -143,7 +156,7 @@ Usado pelo `Pico/button.py`. Pull-up interno, ativo em nível baixo (pressionado
 
 Cada botão liga o GPIO ao GND (pull-up interno, ativo em nível baixo).
 
-<img src="Pico/conexao/Pico_Multimidia.svg" alt="Ligação dos botões multimídia ao Pico" width="600">
+<img src="Pico/conexao/Pico_X_Multimidia.svg" alt="Ligação dos botões multimídia ao Pico" width="600">
 
 ## Licença
 

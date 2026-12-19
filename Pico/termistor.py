@@ -5,6 +5,8 @@ Pinout
                               |
                           (ADC1 GP27)
 
+Diagrama: Pico/conexao/Pico_X_Termistor_NTC_10k.svg
+
 '''
 
 import time
@@ -25,7 +27,7 @@ def ler_temperatura():
     tensao = (termistor.value * 3.3) / 65535
     resistencia = (R0 * tensao) / (3.3 - tensao)  # Fórmula do divisor de tensão
 
-    # Fórmula de Steinhart-Hart para converter resistência em temperatura
+    # Equação do parâmetro beta (forma simplificada de Steinhart-Hart) para converter resistência em temperatura
     temperatura_kelvin = 1 / ((1 / T0) + (1 / BETA) * math.log(resistencia / R0))
     temperatura_celsius = temperatura_kelvin - 273.15  # Converte para Celsius
 
