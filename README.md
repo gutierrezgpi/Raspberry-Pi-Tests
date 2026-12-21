@@ -4,6 +4,13 @@ Testes e exemplos com **Raspberry Pi Pico** em **CircuitPython**: sensores ambie
 
 Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou importe a partir dele) e veja a saída no console serial.
 
+### Organização
+
+Este repositório reúne os testes de componente. Os projetos montados com esses componentes, como o [Datalogger](https://github.com/gutierrezgpi/Datalogger), ficam em repositórios próprios e apontam para cá, sem repetir os testes.
+
+- Há um teste por componente, com pinagem (`Pinagens/`), diagrama de ligação (`Pico/conexao/`), datasheet (`Datasheet/`) e, quando já foi medido, um relatório do comportamento em `docs/` (ex.: [docs/cartao_sd.md](docs/cartao_sd.md)).
+- `CHANGELOG.md` registra o que mudou no projeto e o motivo de cada mudança.
+
 <p align="center">
   <img src="Imagens/Pico.webp" alt="Raspberry Pi Pico" width="160">
   <img src="Imagens/BMP280.webp" alt="Sensor BMP280" width="160">
@@ -22,13 +29,16 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
 | `Pico/ldr.py`, `termistor.py` | Luz (LDR) e temperatura (termistor NTC 10k) por entrada analógica |
 | `Pico/temperatura_placa.py` | Temperatura interna do RP2040 |
 | `Pico/medir_vsys.py` | Tensão de alimentação (VSYS) com média móvel simples e exponencial |
-| `Pico/cartao_sd.py` | Gravação em cartão micro SD |
+| `Pico/cartao_sd.py` | Gravação em cartão micro SD, com remontagem automática se o cartão sair |
+| `Pico/cartao_sd_leitura.py` | Lista e mostra o que está gravado no cartão (montado como somente leitura) |
+| `Pico/cartao_sd_velocidade.py` | Velocidade do cartão: `adafruit_sdcard` × `sdcardio` em várias frequências do SPI |
 | `Pico/oled_ssd1306.py` | Display OLED SSD1306 128×64 por I2C |
 | `Pico/data_hora*.py`, `carimbo_tempo.py` | Data, hora e carimbo de tempo |
 | `Pico/botao.py`, `led_placa_*.py` | Botão e LED da placa |
 | `Pico/teclado_*.py` | Pico como teclado USB (HID), com layout brasileiro em `adafruit_hid/keyboard_layout_br.py` |
 | `Pico/controle_midia.py` | Botões físicos de mídia (play/pause, faixa, volume) |
 | `Serial/` | Troca de dados entre o Pico e o computador pela USB (`usb_cdc`), com leitores para Linux e Windows |
+| `docs/` | Relatório do comportamento de cada componente testado (um arquivo por componente) |
 | `Datasheet/` | Datasheets dos componentes usados |
 | `Imagens/` | Fotos dos componentes |
 | `Pinagens/` | Pinagem de cada componente (SVG) |
@@ -36,21 +46,21 @@ Cada script é independente: copie para o drive `CIRCUITPY` como `code.py` (ou i
 
 ## Ambiente
 
-- Adafruit CircuitPython 9.1.1
-- Para o cartão SD, crie a pasta `sd` no drive `CIRCUITPY`.
+- Adafruit CircuitPython 10.x, com as bibliotecas do bundle 10.x. Os scripts do cartão SD rodam no 10.1.4; os demais foram escritos no 9.1.1.
+- Para o cartão SD, crie a pasta `sd` no drive `CIRCUITPY` (obrigatório, ver [Cartão SD](#cartão-sd)).
 
 Bibliotecas da Adafruit (copie para `CIRCUITPY/lib`):
 
 - [Adafruit_CircuitPython_BMP280](https://github.com/adafruit/Adafruit_CircuitPython_BMP280/releases/tag/3.3.2)
 - [Adafruit_CircuitPython_DHT](https://github.com/adafruit/Adafruit_CircuitPython_DHT/releases/tag/4.0.4)
-- [Adafruit_CircuitPython_SD](https://github.com/adafruit/Adafruit_CircuitPython_SD/releases/tag/3.3.23)
+- [Adafruit_CircuitPython_SD](https://github.com/adafruit/Adafruit_CircuitPython_SD) (versão 3.3.28). O CircuitPython também traz o driver nativo `sdcardio`; veja a comparação em [docs/cartao_sd.md](docs/cartao_sd.md)
 - [Adafruit_CircuitPython_HID](https://github.com/adafruit/Adafruit_CircuitPython_HID/releases/tag/6.1.1)
 - [Adafruit_CircuitPython_BusDevice](https://github.com/adafruit/Adafruit_CircuitPython_BusDevice/releases/tag/5.2.9) (usada pelo BMP280, pelo SD e pelo OLED)
 - [Adafruit_CircuitPython_SSD1306](https://github.com/adafruit/Adafruit_CircuitPython_SSD1306) e [Adafruit_CircuitPython_framebuf](https://github.com/adafruit/Adafruit_CircuitPython_framebuf) (OLED; copie também o `font5x8.bin` para a raiz do `CIRCUITPY`)
 
 ## Ligações
 
-A pinagem de cada componente fica em `Pinagens/` e os diagramas de ligação ao Pico em `Pico/conexao/`. A montagem abaixo é a mesma do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então os testes rodam sem mudar fios.
+A pinagem de cada componente fica em `Pinagens/` e os diagramas de ligação ao Pico em `Pico/conexao/`. As ligações do BMP280, DHT22, OLED, LDR e cartão SD são as mesmas do [Datalogger](https://github.com/gutierrezgpi/Datalogger) na versão Pico, então esses testes rodam na montagem dele sem mudar fios. **Exceções:** o botão (`Pico/botao.py`, GP15) e o controle de mídia (`Pico/controle_midia.py`, GP11 a GP15) usam pinos que no Datalogger são do BMP280 (GP14/GP15) e do cartão SD (GP10 a GP13). Para rodar esses dois, desligue o BMP280 e o SD. Os botões do Datalogger ficam no GP17 e no GP18.
 
 <img src="Pinagens/Pico.svg" alt="Pinagem do Raspberry Pi Pico" width="600">
 
@@ -114,6 +124,10 @@ O divisor é o inverso do LDR: o resistor fixo fica no 3V3 e o termistor no GND.
 | CS | GP13 |
 
 <img src="Pico/conexao/Pico_X_Modulo_Cartao_Micro_SD.svg" alt="Ligação do módulo de cartão micro SD ao Pico" width="600">
+
+Com um cartão bom, o módulo grava e lê sem erro de 250 kHz a 10,4 MHz. Com o `adafruit_sdcard`, o programa se recupera quando o cartão falta ou é retirado; o `sdcardio` é mais rápido, mas trava o Pico se o cartão sair durante a gravação. A confiabilidade varia de cartão para cartão. A pasta `sd` precisa existir no `CIRCUITPY`.
+
+Medições, falhas e comparação entre drivers e cartões em [docs/cartao_sd.md](docs/cartao_sd.md).
 
 ### Alimentação externa
 
