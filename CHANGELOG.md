@@ -2,6 +2,10 @@
 
 O que mudou no projeto, o mais recente no topo.
 
+- 2026-12-21: novo teste do receptor IR (`Pico/receptor_ir.py`)
+  - ligado ao GP19 e alimentado pelo 3V3, com filtro RC no VS (100 Ω, 100 µF e 100 nF) contra o ruído; identificação como VS1838 é suposição
+  - mostra os pulsos e os bytes de cada tecla e decodifica NEC e Panasonic (Kaseikyo), sem bibliotecas externas
+  - foto, pinagem, diagrama de ligação e datasheet do VS1838B (Sivago); detalhes em docs/receptor_ir.md
 - 2026-12-21: resultados do cartão SD saem do README para docs/cartao_sd.md
   - o README fica com um resumo e o link; o formato vale para os próximos componentes
   - anotado que todos os testes do SD foram feitos sem capacitores

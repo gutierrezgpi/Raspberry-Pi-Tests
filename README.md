@@ -19,6 +19,7 @@ Este repositório reúne os testes de componente. Os projetos montados com esses
   <img src="Imagens/Termistor_NTC_10k.webp" alt="Termistor NTC 10k" width="160">
   <img src="Imagens/Modulo_Cartao_Micro_SD.webp" alt="Módulo de cartão micro SD" width="160">
   <img src="Imagens/OLED_SSD1306.webp" alt="Display OLED SSD1306 128×64" width="160">
+  <img src="Imagens/Receptor_IR.webp" alt="Receptor IR de 38 kHz" width="160">
 </p>
 
 ## O que tem aqui
@@ -36,6 +37,7 @@ Este repositório reúne os testes de componente. Os projetos montados com esses
 | `Pico/data_hora*.py`, `carimbo_tempo.py` | Data, hora e carimbo de tempo |
 | `Pico/botao.py`, `led_placa_*.py` | Botão e LED da placa |
 | `Pico/teclado_*.py` | Pico como teclado USB (HID), com layout brasileiro em `adafruit_hid/keyboard_layout_br.py` |
+| `Pico/receptor_ir.py` | Receptor infravermelho: pulsos e código (NEC) de um controle remoto |
 | `Pico/controle_midia.py` | Botões físicos de mídia (play/pause, faixa, volume) |
 | `Serial/` | Troca de dados entre o Pico e o computador pela USB (`usb_cdc`), com leitores para Linux e Windows |
 | `docs/` | Relatório do comportamento de cada componente testado (um arquivo por componente) |
@@ -128,6 +130,20 @@ O divisor é o inverso do LDR: o resistor fixo fica no 3V3 e o termistor no GND.
 Com um cartão bom, o módulo grava e lê sem erro de 250 kHz a 10,4 MHz. Com o `adafruit_sdcard`, o programa se recupera quando o cartão falta ou é retirado; o `sdcardio` é mais rápido, mas trava o Pico se o cartão sair durante a gravação. A confiabilidade varia de cartão para cartão. A pasta `sd` precisa existir no `CIRCUITPY`.
 
 Medições, falhas e comparação entre drivers e cartões em [docs/cartao_sd.md](docs/cartao_sd.md).
+
+### Receptor IR
+
+| Receptor IR | Pico |
+| --- | --- |
+| 1 OUT | GP19 (pino 25) |
+| 2 GND | GND (pino 28) |
+| 3 VS | 3V3(OUT) (pino 36) |
+
+Receptor de controle remoto de 38 kHz, provavelmente um VS1838 (sem marcação no corpo). Alimente com **3,3 V**: a saída sobe até a tensão de alimentação, e 5 V danificam o GPIO. Ponha um resistor de 100 Ω em série no VS e, depois dele, um capacitor de 100 µF e outro de 100 nF em paralelo entre VS e GND, junto ao receptor: sem esse filtro aparecem muitos pulsos de ruído. O GP19 está livre na montagem do Datalogger.
+
+Identificação, datasheet e o que o teste mostra em [docs/receptor_ir.md](docs/receptor_ir.md).
+
+<img src="Pico/conexao/Pico_X_Receptor_IR.svg" alt="Ligação do receptor IR ao Pico, com filtro RC no VS" width="600">
 
 ### Alimentação externa
 
